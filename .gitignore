@@ -1,0 +1,9 @@
+# dependencias
+node_modules
+# build de producción
+dist
+# archivos del editor
+.vscode
+.idea
+# sistema
+.DS_Store
